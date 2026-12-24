@@ -71,3 +71,115 @@
 - 🛠️ Solidity · OpenZeppelin · Foundry · Hardhat · Ethers.js / Viem · Remix · Slither · OpenZeppelin Defender · IPFS / Arweave off-chain storage
 
   Solidity、OpenZeppelin、Foundry、Hardhat、Ethers.js / Viem、Remix、Slither、OpenZeppelin Defender，以及 IPFS / Arweave 链下存储对接
+
+---
+
+### 🦀 Rust
+
+**Systems Programming · 系统编程功底**
+
+- 🧱 Solid grasp of ownership, borrowing and lifetimes; writes correct code around the borrow checker, and uses traits, generics and associated types to abstract reusable components
+
+  扎实掌握所有权、借用与生命周期，能够围绕借用检查器写出正确代码；用 Trait、泛型与关联类型抽象可复用组件
+- 🧯 Error handling with `Result` / `Option` and explicit propagation; no hidden panics on the hot path; comfortable with `unsafe` only when FFI / performance mandates it
+
+  以 `Result` / `Option` 做显式错误处理与错误传播，关键路径不依赖隐式 panic；仅在 FFI 或性能必要时使用 `unsafe`
+- 🔗 Familiar with zero-copy deserialization, serde/borsh serialization, and memory-efficient data layout for high-throughput indexers and relayers
+
+  熟悉零拷贝反序列化、serde / borsh 序列化与高吞吐索引器 / 中继服务的内存高效数据布局
+
+**On-chain & WASM · 链上与合约方向**
+
+- 🌐 Built eWASM demos compiling Rust to WASM contracts; understands the WASM execution model, entry point and host/guest boundary
+
+  有 eWASM 实操经验，将 Rust 编译为 WASM 合约；理解 WASM 执行模型、入口函数与宿主 / 访客边界
+- 🔭 Deepening in the Solana / Anchor ecosystem: program account model (owner / rent / zero-copy), PDA and signer seeds, CPI between programs, SPL token interfaces and on-chain state design
+
+  正在深入 Solana / Anchor 生态：程序账户模型（owner / rent / 零拷贝）、PDA 与签名种子、程序间 CPI 调用、SPL 代币接口与链上状态设计
+
+**Off-chain & Tooling · 链下与工具链**
+
+- ⚡ Uses Rust for high-performance off-chain components: indexers, monitors, relay services and CLI tools, paired with the Go backend for business orchestration
+
+  用 Rust 编写高性能链下组件：索引器、监控、中继服务与 CLI 工具，业务编排层与 Go 服务端协同
+- 📦 Crates & runtime: Cargo, tokio (async runtime), serde, borsh, reqwest, solana-program, anchor-lang
+
+  依赖与运行时：Cargo、tokio 异步运行时、serde、borsh、reqwest、solana-program、anchor-lang
+
+---
+
+### 🛠 Tech Stack
+
+**Smart Contracts / EVM**
+
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat&logo=solidity&logoColor=white)
+![OpenZeppelin](https://img.shields.io/badge/OpenZeppelin-627FF4?style=flat)
+![Foundry](https://img.shields.io/badge/Foundry-1F1F1F?style=flat)
+![Hardhat](https://img.shields.io/badge/Hardhat-FDE55B?style=flat)
+![Viem](https://img.shields.io/badge/Viem-1A1A1A?style=flat)
+![Ethers.js](https://img.shields.io/badge/Ethers.js-3C3C3D?style=flat)
+![Slither](https://img.shields.io/badge/Slither-4B32C3?style=flat)
+![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white)
+![BNB Chain (BSC)](https://img.shields.io/badge/BNB_Chain-BSC-F0B90B?style=flat&logo=bnbchain&logoColor=white)
+![Polygon](https://img.shields.io/badge/Polygon-8247E5?style=flat&logo=polygon&logoColor=white)
+![OP Stack](https://img.shields.io/badge/OP_Stack-FF0420?style=flat&logo=optimism&logoColor=white)
+
+**Rust / WASM / Solana**
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
+![WebAssembly](https://img.shields.io/badge/WASM-654FF0?style=flat&logo=webassembly&logoColor=white)
+![Solana](https://img.shields.io/badge/Solana-9945FF?style=flat&logo=solana&logoColor=white)
+![Anchor](https://img.shields.io/badge/Anchor-39D0D8?style=flat)
+![Tokio](https://img.shields.io/badge/Tokio-000000?style=flat)
+![Borsh](https://img.shields.io/badge/Borsh-7A4F1F?style=flat)
+
+**Backend & Infrastructure**
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![FISCO BCOS](https://img.shields.io/badge/FISCO_BCOS-2A5DB0?style=flat)
+![Hyperledger Fabric](https://img.shields.io/badge/Hyperledger_Fabric-2C3D63?style=flat&logo=hyperledger&logoColor=white)
+![Cosmos](https://img.shields.io/badge/Cosmos-2E3148?style=flat&logo=cosmossdk&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+
+---
+
+### 🚀 Experience & Projects
+
+- 🌉 Led development of a **heterogeneous cross-chain bridge**: public ↔ consortium chain hybrid architecture with light-client verification + MPC relays + fraud-proof guardian network; passed SlowMist's dedicated cross-chain security audit
+
+  主导**异构跨链桥**研发：公链 ↔ 联盟链混合架构，轻客户端验证 + MPC 中继 + 欺诈证明守护网络，通过慢雾专项安全审计
+- 🎨 Architected a decentralized **NFT trading platform**: Layer2 scaling + consortium-chain compliance layer + IPFS storage; contracts double-audited by CertiK / SlowMist
+
+  负责去中心化 **NFT 交易平台**架构：Layer2 扩容 + 联盟链合规层 + IPFS 存储，合约经 CertiK / 慢雾双重审计
+- 🗄️ Designed a **Layer2 DA service** on OP Stack: KZG batch proof generation & verification, order-of-magnitude gains in TPS and verification latency
+
+  基于 OP Stack 设计 **Layer2 DA 服务**：KZG 批量证明生成与验证，TPS 与验证延迟均实现数量级提升
+- ⛓️ Built a high-performance **public chain from 0 to 1**: consensus framework, P2P networking, parallel transaction execution engine — 30x performance improvement
+
+  0-1 参与自研**高性能公链**上线：共识框架、P2P 网络协议、交易并行执行引擎，性能提升 30 倍
+- 🏦 Built a **FISCO BCOS blockchain access platform** for enterprise systems: full-lifecycle digital asset management and high-concurrency minting
+
+  为企业级系统构建 **FISCO BCOS** 区块链接入平台：数字资产全生命周期管理、高并发铸造
+- 💻 Open source: [**PBFT**](https://github.com/WuEcho/PBFT) (Byzantine fault-tolerant consensus in Go ⭐50), [**DPoSDemo**](https://github.com/WuEcho/DPoSDemo), [**PoSDemo**](https://github.com/WuEcho/PoSDemo), [**pyth-monitor**](https://github.com/WuEcho/pyth-monitor), [**RoadUniverseContract**](https://github.com/WuEcho/RoadUniverseContract), [**op-contract**](https://github.com/WuEcho/op-contract), [**ewasm-rust-demo**](https://github.com/WuEcho/ewasm-rust-demo), etc.
+
+  开源项目：[**PBFT**](https://github.com/WuEcho/PBFT)（Go 实现拜占庭容错共识 ⭐50）、[**DPoSDemo**](https://github.com/WuEcho/DPoSDemo)、[**PoSDemo**](https://github.com/WuEcho/PoSDemo)、[**pyth-monitor**](https://github.com/WuEcho/pyth-monitor)、[**RoadUniverseContract**](https://github.com/WuEcho/RoadUniverseContract)、[**op-contract**](https://github.com/WuEcho/op-contract)、[**ewasm-rust-demo**](https://github.com/WuEcho/ewasm-rust-demo) 等
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <a href="https://github.com/WuEcho">
+    <img src="https://ghchart.rshah.org/2E8B57/WuEcho" alt="GitHub contribution chart" width="640"/>
+  </a>
+</p>
+
+<p align="center">
+  <i>"Trust the chain, verify everything."</i> ⚡
+</p>
