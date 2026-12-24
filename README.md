@@ -18,9 +18,9 @@
 - 🔬 **Consensus**: independently implemented PoW and PBFT consensus; led core optimizations on the network & consensus layers
 
   **共识算法**：独立实现过 PoW、PBFT 共识，主导过网络层与共识层的性能优化
-- 🚀 **Layer2**: designed and shipped a DA (Data Availability) service on OP Stack, familiar with KZG commitments and scaling techniques
+- 🚀 **Layer2 & OP Stack**: deep understanding of OP Stack modular architecture, including rollup core, derivation pipeline, batch submission, DA layer, fault proof and L1/L2 message passing; designed and shipped a DA (Data Availability) service on OP Stack, familiar with KZG commitments and scaling techniques
 
-  **Layer2**：基于 OP Stack 设计并落地 DA（数据可用性）服务，熟悉 KZG 承诺等扩容技术
+  **Layer2 & OP Stack**：深入理解 OP Stack 模块化架构，包含 Rollup 核心、数据推导流水线、批量上链、数据可用性层、欺诈证明、L1/L2 消息互通；基于 OP Stack 设计并落地 DA（数据可用性）服务，熟悉 KZG 承诺等扩容技术
 - 📜 **Smart Contracts**: expert in gas optimization and vulnerability defense; contracts audited by CertiK, SlowMist and other leading firms
 
   **智能合约**：精通 Gas 优化与常见漏洞防御，合约通过 CertiK、慢雾等机构审计
@@ -30,6 +30,26 @@
 - 📫 Reach me: echoweb3dev@163.com · WeChat: `funky-echo`
 
 ---
+
+## ⚙️ Public Chain Development
+
+Deep dive into EVM-compatible public chains including Ethereum, BSC and Polygon, with hands-on experience on OP Stack modular rollup.
+
+- **Ethereum**: Geth node operation & private chain construction, RPC service tuning, block sync optimization, validator monitoring, gas strategy analysis, EIP research & implementation (EIP-191, EIP-7683 etc.), MEV basic awareness, safe transaction batch construction.
+
+  **Ethereum**：Geth 节点运维与私链搭建、RPC 服务调优、区块同步优化、验证节点监控、Gas 策略分析、EIP 研究与落地（EIP-191、EIP-7683 等）、MEV 基础认知、安全交易批量构造。
+- **BNB Chain (BSC)**: Full node / archive node deployment, cross-chain relay interaction, consensus & validator cluster troubleshooting, gas fee estimation under high TPS, mempool observation, compatible smart contract migration and security adaptation.
+
+  **BNB Chain (BSC)**：全节点 / 归档节点部署、跨链中继交互、共识与验证节点集群排障、高 TPS 场景 Gas 预估、交易池观测、合约迁移适配与安全改造。
+- **Polygon**: Polygon PoS node maintenance, L2 transaction flow, bridge deposit/withdrawal lifecycle, state sync mechanism, contract deployment on Polygon chain, multi-chain RPC routing design.
+
+  **Polygon**：Polygon PoS 节点运维、L2 交易流程、桥存提全生命周期、状态同步机制、合约部署、多链 RPC 路由设计。
+- **OP Stack Rollup**: Modular rollup stack dissection, sequencer & batch submitter operation, derivation pipeline customization, DA layer integration, L1 security anchoring, cross-layer message verification, fault proof workflow and rollup contract upgrade governance.
+
+  **OP Stack Rollup**：模块化 Rollup 拆解、排序器与批量提交器运维、数据推导流水线定制、DA 层接入、L1 安全锚定、跨层消息校验、欺诈证明流程、Rollup 合约升级治理。
+- Common capabilities: Multi-chain unified RPC gateway design, chain data crawler & event subscription, block explorer backend logic, chain indexer building, node high availability & disaster recovery, signature service for multi-chain wallet.
+
+  通用能力：多链统一 RPC 网关设计、链上数据爬虫与事件订阅、区块浏览器后端逻辑、链索引器开发、节点高可用与容灾、多链钱包签名服务。
 
 ### 📜 Smart Contracts
 
@@ -184,9 +204,9 @@
 - 🎨 Architected a decentralized **NFT trading platform**: Layer2 scaling + consortium-chain compliance layer + IPFS storage; contracts double-audited by CertiK / SlowMist
 
   负责去中心化 **NFT 交易平台**架构：Layer2 扩容 + 联盟链合规层 + IPFS 存储，合约经 CertiK / 慢雾双重审计
-- 🗄️ Designed a **Layer2 DA service** on OP Stack: KZG batch proof generation & verification, order-of-magnitude gains in TPS and verification latency
+- 🗄️ Designed a **Layer2 DA service** on OP Stack: KZG batch proof generation & verification, order-of-magnitude gains in TPS and verification latency; integrated with sequencer batch submission and modular DA settlement
 
-  基于 OP Stack 设计 **Layer2 DA 服务**：KZG 批量证明生成与验证，TPS 与验证延迟均实现数量级提升
+  基于 OP Stack 设计 **Layer2 DA 服务**：KZG 批量证明生成与验证，TPS 与验证延迟均实现数量级提升；对接排序器批量提交流程，实现模块化 DA 结算
 - ⛓️ Built a high-performance **public chain from 0 to 1**: consensus framework, P2P networking, parallel transaction execution engine — 30x performance improvement
 
   0-1 参与自研**高性能公链**上线：共识框架、P2P 网络协议、交易并行执行引擎，性能提升 30 倍
