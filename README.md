@@ -54,6 +54,30 @@
 
   参与 **DeFi 产品矩阵**合约研发：AMM 池子、质押 / 锁仓、借贷与奖励分发，落地多款经主流机构审计的成熟产品
 
+**DEX & AMM Hooks · 去中心化交易**
+
+- 🔀 Hands-on with **PancakeSwap Infinity (V4) Hooks**: built CL / Bin pool hooks implementing `afterInitialize` / `beforeSwap` lifecycle callbacks, integrated with an `AttestationRegistry` that verifies zkTLS proofs of CEX 30-day spot volume; qualified users receive a swap-fee discount, while account details and volume stay private on-chain
+
+  **PancakeSwap Infinity (V4) Hooks** 实战：编写 CL / Bin 池钩子合约，实现 `afterInitialize` / `beforeSwap` 生命周期回调；对接 `AttestationRegistry` 校验 CEX 30 天现货交易量的 zkTLS 证明，达标用户享受手续费折扣，账户与交易量数据链上隐私不暴露
+- ⚖️ Familiar with **Uniswap V3** concentrated liquidity (tick range, concentrated position, fee tier) and **Uniswap V4** Hooks / PoolManager architecture; understands how hooks hook into swap, liquidity and fee flows and how pool logic is composed modularly
+
+  熟悉 **Uniswap V3** 集中流动性（tick 区间、仓位集中、费率档位）与 **Uniswap V4** Hooks / PoolManager 架构；理解钩子如何切入交换、流动性与手续费流程，以及池逻辑的模块化组合
+- 💱 AMM mechanics: constant-product & concentrated-liquidity pricing, swap routing, LP fee distribution, TWAP oracle and flash-swap protection
+
+  AMM 机理：恒定乘积与集中流动性定价、兑换路由、LP 手续费分发、TWAP 预言机与闪电兑换防护
+
+**RWA · 真实世界资产代币化**
+
+- 🏦 RWA tokenization: compliant security tokens based on **ERC-3643 (T-REX)** — identity / whitelist gating, transfer restrictions, freeze / pause and role-based permissions (issuer / agent / holder)
+
+  **RWA 资产代币化**：基于 **ERC-3643 (T-REX)** 的合规证券型代币——身份 / 白名单准入、转让限制、冻结暂停与基于角色的权限分层（发行人 / 代理 / 持有人）
+- 🔗 Asset-backed lifecycle: off-chain collateral custody, on-chain mint / burn against reserves, redemption and reserve attestation; maps real-world income, equity or credit onto-chain with traceable issuance and compliance records
+
+  资产抵押全生命周期：链下抵押托管、按储备链上铸币 / 销毁、赎回与储备证明；将链下收益、股权或债权映射上链，发行与合规留痕可追溯
+- 🛡️ Compliance guardrails: investor accreditation, jurisdiction restrictions, blacklist / blocklist handling and on-chain audit trail; aligned with Reg D / Reg S-style issuance flows and auditable registry state
+
+  合规护栏：投资者合格认定、司法辖区限制、黑名单处理与链上审计轨迹；贴近 Reg D / Reg S 式发行流程与可审计的登记状态
+
 **Security & Engineering · 安全与工程化**
 
 - 🛡️ Threat modeling against reentrancy, integer overflow/underflow, flash-loan attacks, signature replay and privilege escalation; follows checks-effects-interactions and pull-over-push patterns
@@ -123,6 +147,9 @@
 ![BNB Chain (BSC)](https://img.shields.io/badge/BNB_Chain-BSC-F0B90B?style=flat&logo=bnbchain&logoColor=white)
 ![Polygon](https://img.shields.io/badge/Polygon-8247E5?style=flat&logo=polygon&logoColor=white)
 ![OP Stack](https://img.shields.io/badge/OP_Stack-FF0420?style=flat&logo=optimism&logoColor=white)
+![Uniswap](https://img.shields.io/badge/Uniswap-FF007A?style=flat)
+![PancakeSwap](https://img.shields.io/badge/PancakeSwap-D1884F?style=flat)
+![ERC-3643](https://img.shields.io/badge/ERC--3643-6236CB?style=flat)
 
 **Rust / WASM / Solana**
 
@@ -166,9 +193,9 @@
 - 🏦 Built a **FISCO BCOS blockchain access platform** for enterprise systems: full-lifecycle digital asset management and high-concurrency minting
 
   为企业级系统构建 **FISCO BCOS** 区块链接入平台：数字资产全生命周期管理、高并发铸造
-- 💻 Open source: [**PBFT**](https://github.com/WuEcho/PBFT) (Byzantine fault-tolerant consensus in Go ⭐50), [**DPoSDemo**](https://github.com/WuEcho/DPoSDemo), [**PoSDemo**](https://github.com/WuEcho/PoSDemo), [**pyth-monitor**](https://github.com/WuEcho/pyth-monitor), [**RoadUniverseContract**](https://github.com/WuEcho/RoadUniverseContract), [**op-contract**](https://github.com/WuEcho/op-contract), [**ewasm-rust-demo**](https://github.com/WuEcho/ewasm-rust-demo), etc.
+- 💻 Open source: [**PBFT**](https://github.com/WuEcho/PBFT) (Byzantine fault-tolerant consensus in Go ⭐50), [**DPoSDemo**](https://github.com/WuEcho/DPoSDemo), [**PoSDemo**](https://github.com/WuEcho/PoSDemo), [**pyth-monitor**](https://github.com/WuEcho/pyth-monitor), [**pancake-v4-hooks**](https://github.com/WuEcho/pancake-transaction-oracle-hooks), [**RoadUniverseContract**](https://github.com/WuEcho/RoadUniverseContract), [**op-contract**](https://github.com/WuEcho/op-contract), [**ewasm-rust-demo**](https://github.com/WuEcho/ewasm-rust-demo), etc.
 
-  开源项目：[**PBFT**](https://github.com/WuEcho/PBFT)（Go 实现拜占庭容错共识 ⭐50）、[**DPoSDemo**](https://github.com/WuEcho/DPoSDemo)、[**PoSDemo**](https://github.com/WuEcho/PoSDemo)、[**pyth-monitor**](https://github.com/WuEcho/pyth-monitor)、[**RoadUniverseContract**](https://github.com/WuEcho/RoadUniverseContract)、[**op-contract**](https://github.com/WuEcho/op-contract)、[**ewasm-rust-demo**](https://github.com/WuEcho/ewasm-rust-demo) 等
+  开源项目：[**PBFT**](https://github.com/WuEcho/PBFT)（Go 实现拜占庭容错共识 ⭐50）、[**DPoSDemo**](https://github.com/WuEcho/DPoSDemo)、[**PoSDemo**](https://github.com/WuEcho/PoSDemo)、[**pyth-monitor**](https://github.com/WuEcho/pyth-monitor)、[**pancake-v4-hooks**](https://github.com/WuEcho/pancake-transaction-oracle-hooks)、[**RoadUniverseContract**](https://github.com/WuEcho/RoadUniverseContract)、[**op-contract**](https://github.com/WuEcho/op-contract)、[**ewasm-rust-demo**](https://github.com/WuEcho/ewasm-rust-demo) 等
 
 ---
 
